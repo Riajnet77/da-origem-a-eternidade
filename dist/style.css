@@ -65,3 +65,11 @@
 .optional-pdf{border-top:1px solid var(--line);margin-top:12px;padding-top:8px;font-size:13px;color:var(--muted)}
 .optional-pdf summary{cursor:pointer;font-weight:650;color:var(--forest)}.optional-pdf a{display:block;margin-top:7px;color:var(--forest);text-decoration:underline}
 @media(max-width:700px){.orientation-intro{grid-template-columns:1fr;gap:0}.orientation-photo{padding:0 16px 16px}.orientation-photo img{border-radius:9px}.verse-focus-note{padding:12px}.verses .verse-important{padding:6px 8px}}
+
+/* Referências acessíveis: explicação local antes da consulta externa. */
+.reference-note{border-top:1px solid var(--line);padding:14px 0 4px;margin-top:12px}
+.reference-note h4{margin:0 0 9px;color:var(--forest);font-size:1rem}
+.reference-note p{font-size:1rem;line-height:1.65;color:var(--ink);margin:0 0 10px}
+.original-reference{margin:14px 0 0;border-top:1px solid var(--line);padding-top:12px}
+.original-reference summary{cursor:pointer;color:var(--forest);font-weight:650;font-size:.9rem}
+.original-reference p{margin:10px 0!important}
