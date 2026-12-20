@@ -49,3 +49,19 @@
 .perspective-source summary{cursor:pointer;color:var(--forest);font-weight:650}
 .perspective-source ul{padding-left:20px;margin:12px 0 0}.perspective-source li{margin:7px 0}.perspective-source a{text-decoration:underline;color:var(--forest);font-size:14px;overflow-wrap:anywhere}
 @media(max-width:600px){.perspective-panel,.biblical-response,.meaning-impact{padding:16px 15px}.deep-study p{font-size:1rem;line-height:1.73}.deep-study .deep-lead{font-size:1.06rem}}
+
+/* Opening image keeps its entire native aspect ratio — no cropped page or cover. */
+.orientation-intro{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);align-items:center;gap:24px}
+.orientation-photo{background:none;min-height:0;max-height:none;height:auto;padding:22px 22px 22px 0}
+.orientation-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:12px}
+.verse-focus-note{border:1px solid #d9bc74;border-left:4px solid #b78a3c;background:#fcf4db;border-radius:9px;padding:14px 16px;margin:0 0 16px}
+.verse-focus-tag{display:block;color:#624715;font-weight:750;font-size:14px;margin-bottom:5px}
+.verse-focus-note p,.reading .verse-focus-note p{font-size:15px;line-height:1.5;color:#514124;margin:0 0 6px;font-weight:550}
+.verse-focus-note small{display:block;color:#685b44;font-size:13px;line-height:1.45}
+.verses .verse-important{background:#fcf4db;border-inline-start:3px solid #c49a4b;border-radius:5px;padding:7px 10px;color:#30281a;font-weight:600}
+.verse-mark{background:transparent;color:inherit;font-weight:inherit}
+.compare-row .verse-important{height:100%;margin:0 0 10px}
+.analysis-emphasis{color:#233e2f;font-weight:750}
+.optional-pdf{border-top:1px solid var(--line);margin-top:12px;padding-top:8px;font-size:13px;color:var(--muted)}
+.optional-pdf summary{cursor:pointer;font-weight:650;color:var(--forest)}.optional-pdf a{display:block;margin-top:7px;color:var(--forest);text-decoration:underline}
+@media(max-width:700px){.orientation-intro{grid-template-columns:1fr;gap:0}.orientation-photo{padding:0 16px 16px}.orientation-photo img{border-radius:9px}.verse-focus-note{padding:12px}.verses .verse-important{padding:6px 8px}}
