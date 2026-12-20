@@ -73,3 +73,52 @@
 .original-reference{margin:14px 0 0;border-top:1px solid var(--line);padding-top:12px}
 .original-reference summary{cursor:pointer;color:var(--forest);font-weight:650;font-size:.9rem}
 .original-reference p{margin:10px 0!important}
+
+/* História humana e comparação de convicções */
+.history-home{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.history-home>div{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:clamp(20px,3vw,36px)}
+.history-home h2{font-size:clamp(1.7rem,3vw,2.35rem);margin:12px 0}
+.history-home p{margin:0 0 20px}
+.history-intro{padding:clamp(20px,3vw,32px);margin:20px 0}
+.history-intro h2{margin-bottom:12px}
+.history-intro p{margin:10px 0;color:var(--ink)}
+.history-overview{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:30px 0;gap:2px;border:1px solid var(--line);background:var(--line);border-radius:10px;overflow:hidden}
+.history-overview a{background:var(--paper);padding:16px 10px;color:var(--forest);font-weight:700;min-width:0;overflow-wrap:anywhere}
+.history-overview a small{display:block;color:var(--muted);font-weight:500;font-size:.85rem;margin-top:6px}
+.history-overview a.christ-era{background:var(--forest);color:white}
+.history-overview a.christ-era small{color:#e9d8a9}
+.history-filters{margin:20px 0}
+.history-timeline{border-left:3px solid #bda062;padding-left:22px;margin:26px 0 40px;display:flex;flex-direction:column;gap:24px}
+.history-event{position:relative;padding:clamp(18px,3vw,30px);scroll-margin-top:120px;min-width:0}
+.history-event:before{content:"";position:absolute;left:-32px;top:35px;width:16px;height:16px;border:3px solid var(--light);border-radius:50%;background:#9c7d3a}
+.history-event header h2{font-size:clamp(1.65rem,3vw,2.25rem);margin:8px 0 18px}
+.history-compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.history-compare section{padding:16px;background:#f7f4ec;border-radius:8px;min-width:0}
+.history-compare section:nth-child(2){background:#edf3ee;border-left:3px solid #718b76}
+.history-compare h3,.history-meaning h3{font-size:1.06rem;color:var(--forest);margin-bottom:9px}
+.history-compare p,.history-meaning p,.knowledge-card p,.belief-detail p{color:var(--ink);line-height:1.7}
+.history-meaning{padding:15px 17px;border-left:3px solid var(--gold);background:#fbf7ed;border-radius:0 8px 8px 0;margin:18px 0 0}
+.history-meaning p{margin:0 0 8px}
+.knowledge-grid,.belief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0}
+.knowledge-card,.belief-card{padding:clamp(20px,3vw,28px)}
+.knowledge-card h2,.belief-card h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:10px 0 16px}
+.knowledge-card h3{font-size:1.05rem;color:var(--forest);margin:15px 0 6px}
+.knowledge-card .text-btn,.belief-card .text-btn{display:inline-block;margin-top:16px}
+.belief-card:hover{border-color:var(--sage)}
+.belief-detail{padding:clamp(20px,4vw,40px);max-width:920px;margin:16px auto 40px}
+.belief-detail>section{margin:0 0 24px}
+.belief-detail h2{font-size:clamp(1.6rem,3vw,2.25rem);margin-bottom:13px;color:var(--forest)}
+.belief-detail h3{margin:20px 0 8px}
+.belief-tension{background:#f7f4ec;border-left:4px solid var(--gold);padding:18px;border-radius:0 9px 9px 0}
+.gold-key{background:#f5e9c8;border-radius:8px;padding:15px;margin:18px 0;color:#493a19}
+.belief-detail .original-reference{margin-bottom:24px}
+.lesson-history{border-left:3px solid var(--gold);padding-left:16px}
+.lesson-invite{margin-top:16px}
+.nav nav{flex-wrap:wrap}
+@media(max-width:760px){
+ .history-home,.history-compare,.knowledge-grid,.belief-grid{grid-template-columns:1fr}
+ .history-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .history-timeline{padding-left:14px}
+ .history-event:before{left:-24px;width:14px;height:14px}
+ .history-event{scroll-margin-top:160px}
+}
