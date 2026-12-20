@@ -34,3 +34,18 @@
 @media(max-width:700px){.orientation-intro{grid-template-columns:1fr;gap:0;margin:16px 0}.orientation-intro>div:first-child{padding:24px}.orientation-photo{min-height:160px;max-height:190px}.story-overview{gap:10px}.scene-copy{padding:12px}.scene-copy h3{font-size:1.14rem}.scene-copy p{font-size:14px}.christ-call{padding:24px}.investigation-home,.evidence-list,.worldview-grid,.foundation-chapter{grid-template-columns:1fr}.foundation-chapter .scene-picture{position:static;max-height:none}.chapter-content{padding:18px}.worldview{padding:20px}.evidence-card{padding:18px}.evidence-mini>a:not(.text-btn){grid-template-columns:1fr 1fr}}
 @media(max-width:360px){.story-overview{grid-template-columns:1fr}}
 .foundation-chapter,.evidence-card{scroll-margin-top:95px}
+
+/* Guided, comparative and substantive reading */
+.deep-study{margin-top:14px}
+.deep-study p{font-size:1.035rem;line-height:1.77;max-width:74ch;color:#34443b;margin:7px 0 0}
+.deep-study .deep-lead{font-size:1.1rem;line-height:1.78}
+.deep-study h3{font-size:1.25rem;font-family:var(--serif);color:var(--forest);margin:0 0 8px;font-weight:600}
+.perspective-panel,.biblical-response,.meaning-impact{padding:20px 22px;border-radius:10px;margin:23px 0;border-left:3px solid #a38a5b;background:#f6f1e5}
+.biblical-response{background:#eaf1e7;border-left-color:#66866b}
+.meaning-impact{background:#f4f6f1;border-left-color:#8d9f8c}
+.deep-references{border-top:1px solid var(--line);padding:18px 0 10px}
+.deep-references p,.perspective-source p{font-size:14px;color:var(--muted)}
+.perspective-source{margin-top:15px;border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:var(--paper)}
+.perspective-source summary{cursor:pointer;color:var(--forest);font-weight:650}
+.perspective-source ul{padding-left:20px;margin:12px 0 0}.perspective-source li{margin:7px 0}.perspective-source a{text-decoration:underline;color:var(--forest);font-size:14px;overflow-wrap:anywhere}
+@media(max-width:600px){.perspective-panel,.biblical-response,.meaning-impact{padding:16px 15px}.deep-study p{font-size:1rem;line-height:1.73}.deep-study .deep-lead{font-size:1.06rem}}
