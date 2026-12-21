@@ -194,3 +194,6 @@
 
 /* Preserve the proportions of the four-panel illustrations. */
 .jesus-intro .scene-picture{height:auto;min-height:0;aspect-ratio:3/2}.study-illustration .scene-picture{height:auto;aspect-ratio:3/2}
+
+/* V20 — release polish */
+.local-tools #local-status:not(:empty){flex-basis:100%;text-align:center;color:var(--forest);font-size:.9rem}.local-tools button{min-height:44px;padding:6px 8px}.share-address{width:100%;margin:12px 0}dialog.card p{margin:12px 0} @media(max-width:480px){.local-tools{gap:5px 10px}.nav .progress-btn{padding:0 2px}.orientation-intro h1{overflow-wrap:break-word}}

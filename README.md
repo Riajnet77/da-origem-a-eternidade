@@ -1,5 +1,5 @@
 # Da Origem à Eternidade / From Origin to Eternity / Del Origen a la Eternidad
-Static web app, V19. No backend or paid API. Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL), with 66 books and 1,189 chapters per edition. Study sections, menus and Bible reading are localized; longer Portuguese care and belief articles have shorter localized versions. Independent scholarly and theological review remains pending.
+Static web app, V20 (public release). No backend or paid API. Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL), with 66 books and 1,189 chapters per edition. Study sections, menus and Bible reading are localized; longer Portuguese care and belief articles have shorter localized versions. Independent scholarly and theological review remains pending.
 
 ## Local preview
 `python -m http.server 8000 --directory dist`; open http://localhost:8000.
@@ -18,3 +18,6 @@ Generated app illustrations; original sources linked within studies. Code is not
 
 ## V19 technical audit
 Run `node tests/audit-static.cjs` from the repository root. The audit validates Bible JSON structure, shell cache files, generated routes and local references in the three languages. It uses a minimal DOM adapter; visual and interactive validation is performed separately in a browser. The 22 blank source-file entries are explicitly labeled in the reader; source data are unchanged. The offline preparation button caches all four text editions (~18 MB), and local progress is device-specific.
+
+## V20 public release
+Public web app with no sign-in requirement or paid API. Page sharing preserves the selected language and route, without including notes or personal progress. Progressive Web App installation is browser-dependent. No analytics or external tracking added. Portuguese care/belief articles are longer than English and Spanish summaries. This is a Christian study resource, not a substitute for independent scholarly review, pastoral care, or clinical treatment.
