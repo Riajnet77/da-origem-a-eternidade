@@ -122,3 +122,29 @@
  .history-event:before{left:-24px;width:14px;height:14px}
  .history-event{scroll-margin-top:160px}
 }
+
+/* Acolhimento: caminhos de leitura, não perfis pessoais. */
+.care-home{background:var(--forest);color:white;border-radius:14px;padding:clamp(24px,4vw,44px);margin:24px 0}
+.care-home h2{max-width:760px;color:white;margin:12px 0;font-size:clamp(1.9rem,3.5vw,3rem)}
+.care-home .kicker{color:#e9d8a9}
+.care-home p{color:#e2eae2;max-width:800px;margin:12px 0 20px}
+.care-welcome{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;padding:clamp(20px,3vw,32px);margin:20px 0}
+.care-welcome h2{margin-bottom:14px}
+.care-welcome p{color:var(--ink);margin:10px 0}
+.care-quote{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:16px;background:var(--forest);color:white;border-radius:10px;padding:24px}
+.care-quote h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(1.5rem,2.7vw,2.2rem);line-height:1.25;color:white}
+.care-quote .kicker{color:#e9d8a9}
+.care-alert{border:1px solid #c5a777;border-left:4px solid #977335;background:#fbf7ed;border-radius:8px;padding:16px 20px;margin:20px 0;color:var(--ink)}
+.care-alert p{color:var(--ink);margin:6px 0;font-size:1rem}
+.care-alert a{text-decoration:underline;color:var(--forest);font-weight:700}
+.care-search{margin:28px 0 18px}
+.care-search label{display:block;font-weight:700;color:var(--forest);margin-bottom:8px}
+.care-search p{margin-top:8px;font-size:.9rem}
+.care-filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}
+.care-group{margin:32px 0;scroll-margin-top:140px}
+.care-card h3{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.35rem,2.5vw,1.75rem);font-weight:400;line-height:1.25;margin:10px 0 12px;color:var(--forest)}
+.care-card p{color:var(--muted);line-height:1.55}
+.care-next{padding:18px 20px;background:#edf3ee;border-left:4px solid #718b76;border-radius:0 8px 8px 0}
+.care-detail .care-footnote{font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:15px}
+.care-group[hidden],.care-card[hidden],#care-empty[hidden]{display:none!important}
+@media(max-width:760px){.care-welcome{grid-template-columns:1fr}.care-quote{padding:20px}.care-group{scroll-margin-top:170px}.care-filters{gap:6px}.care-home .btn{white-space:normal}}
