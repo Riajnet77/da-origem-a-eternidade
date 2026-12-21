@@ -43,7 +43,7 @@ const foundationFocus=[
 function attachStudyFocus(spec, focus){return focus?{...spec,focus:{ranges:focus[0],reason:focus[1]}}:spec}
 function focusLabel(spec){if(!spec.focus)return '';let label=spec.focus.ranges.map(([ch,start,end])=>ch+':'+start+(start===end?'':'–'+end)).join('; ');return '<div class="verse-focus-note"><span class="verse-focus-tag">Versículos-chave · '+esc(label)+'</span><p>'+esc(spec.focus.reason)+'</p><small>O destaque em dourado indica a ligação com a pergunta do estudo, sem alterar o texto bíblico.</small></div>'}
 function isStudyFocus(spec,ch,n){return !!spec.focus?.ranges.some(([chapter,start,end])=>chapter===ch&&n>=start&&n<=end)}
-function renderVerse(spec,ch,n,t){let important=isStudyFocus(spec,ch,n);return '<p class="verse'+(important?' verse-important':'')+'"><sup>'+n+'</sup> '+(t===undefined?'<span class="missing">Não consta nesta numeração.</span>':important?'<mark class="verse-mark">'+esc(t)+'</mark>':esc(t))+'</p>'}
+function renderVerse(spec,ch,n,t){let important=isStudyFocus(spec,ch,n);return '<p class="verse'+(important?' verse-important':'')+'"><sup>'+n+'</sup> '+(!t?.trim()?'<span class="missing">'+esc(missingVerseText())+'</span>':important?'<mark class="verse-mark">'+esc(t)+'</mark>':esc(t))+'</p>'}
 // Índices de frases de síntese escolhidas no parágrafo de análise de cada tema.
 const analysisFocusSentence=[0,0,1,2,0,1,2,1,0,2,1,1,1,1,0,1,1,0,3,0,1,0,0,0,2,2,1,1,0,0,0,0];
 function emphasizeAnalysis(text,id){let sentences=text.split(/(?<=\.) /),i=analysisFocusSentence[id-1];return sentences.map((s,j)=>j===i?'<strong class="analysis-emphasis">'+esc(s)+'</strong>':esc(s)).join(' ')}

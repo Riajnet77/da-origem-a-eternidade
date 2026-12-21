@@ -1,11 +1,11 @@
 # Da Origem à Eternidade / From Origin to Eternity / Del Origen a la Eternidad
-Static web app. No backend or paid API. Full Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL). Complete Portuguese study catalogue; international introductory editions are explicitly labeled and do not yet reproduce every expanded Portuguese study. Editorial review remains pending.
+Static web app, V19. No backend or paid API. Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL), with 66 books and 1,189 chapters per edition. Study sections, menus and Bible reading are localized; longer Portuguese care and belief articles have shorter localized versions. Independent scholarly and theological review remains pending.
 
 ## Local preview
 `python -m http.server 8000 --directory dist`; open http://localhost:8000.
 
-## Cloudflare Pages (free)
-Create a private GitHub repository and push the source (exclude credentials, .git, and the platform-specific .openai directory if exporting). In Cloudflare Workers & Pages choose Pages and import the repository. Production branch main, framework preset None, blank build command, output directory dist, no environment variables. No database needed. The resulting pages.dev public URL should only be published after reviewing editorial content and licensing. HTTPS enables service worker and offline caching; audio depends on the browser's speech synthesis voices. The app does not collect reader search terms or reflections; local progress/bookmarks are origin-specific and do not automatically move from a previous host.
+## Production (Vercel) and alternative hosting
+Production: https://da-origem-a-eternidade.vercel.app/ — Vercel, main branch, static output directory dist. No build command or environment variables. For an alternative Cloudflare Pages deployment, create a private GitHub repository and push the source (exclude credentials, .git, and the platform-specific .openai directory if exporting). In Cloudflare Workers & Pages choose Pages and import the repository. Production branch main, framework preset None, blank build command, output directory dist, no environment variables. No database needed. The resulting pages.dev public URL should only be published after reviewing editorial content and licensing. HTTPS enables service worker and offline caching; audio depends on the browser's speech synthesis voices. The app does not collect reader search terms or reflections; local progress/bookmarks are origin-specific and do not automatically move from a previous host.
 
 ## Bible licenses
 Original verse data, no automated translation or rewriting. See dist/bible-data/*-source.html and the app's About / Sobre pages; retain attribution and licensing on redistribution.
@@ -15,3 +15,6 @@ Original verse data, no automated translation or rewriting. See dist/bible-data/
 - VBL CC BY-SA 4.0: https://ebible.org/spavbl/copr.htm
 
 Generated app illustrations; original sources linked within studies. Code is not being released under an open-source license by default. Bibliographic and theological independent review pending.
+
+## V19 technical audit
+Run `node tests/audit-static.cjs` from the repository root. The audit validates Bible JSON structure, shell cache files, generated routes and local references in the three languages. It uses a minimal DOM adapter; visual and interactive validation is performed separately in a browser. The 22 blank source-file entries are explicitly labeled in the reader; source data are unchanged. The offline preparation button caches all four text editions (~18 MB), and local progress is device-specific.
