@@ -148,3 +148,12 @@
 .care-detail .care-footnote{font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:15px}
 .care-group[hidden],.care-card[hidden],#care-empty[hidden]{display:none!important}
 @media(max-width:760px){.care-welcome{grid-template-columns:1fr}.care-quote{padding:20px}.care-group{scroll-margin-top:170px}.care-filters{gap:6px}.care-home .btn{white-space:normal}}
+.care-search-row{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}
+.care-search-row .search{flex:1;min-width:180px;margin:0;width:auto}
+.care-search-row .btn{flex-shrink:0;white-space:nowrap}
+#care-count{font-weight:700;color:var(--forest);margin-top:10px}
+#care-results{scroll-margin-top:140px;margin:16px 0 28px}
+#care-results h2{font-size:1.7rem}
+#care-results .belief-grid{margin-top:12px}
+#care-results[hidden],#care-topics[hidden],#care-filters[hidden],#care-clear[hidden],#care-no-results[hidden]{display:none!important}
+@media(max-width:480px){.care-search-row .search{flex-basis:100%}.care-search-row .btn{flex:1}#care-results{scroll-margin-top:170px}}
