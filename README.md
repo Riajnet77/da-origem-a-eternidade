@@ -1,5 +1,5 @@
 # Da Origem à Eternidade / From Origin to Eternity / Del Origen a la Eternidad
-Static web app, V20.1 (public release, home orientation guide). No backend or paid API. Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL), with 66 books and 1,189 chapters per edition. Study sections, menus and Bible reading are localized; longer Portuguese care and belief articles have shorter localized versions. Independent scholarly and theological review remains pending.
+Static web app, V20.2 (public release, full Bible search). No backend or paid API. Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL), with 66 books and 1,189 chapters per edition. Study sections, menus and Bible reading are localized; longer Portuguese care and belief articles have shorter localized versions. Independent scholarly and theological review remains pending.
 
 ## Local preview
 `python -m http.server 8000 --directory dist`; open http://localhost:8000.
@@ -23,3 +23,5 @@ Run `node tests/audit-static.cjs` from the repository root. The audit validates 
 Public web app with no sign-in requirement or paid API. Page sharing preserves the selected language and route, without including notes or personal progress. Progressive Web App installation is browser-dependent. No analytics or external tracking added. Portuguese care/belief articles are longer than English and Spanish summaries. This is a Christian study resource, not a substitute for independent scholarly review, pastoral care, or clinical treatment.
 
 V20.1: the home page brings Care and Convictions together in a single starting guide in all three languages, with direct links to selected topics and the common foundations. The separate complete catalogues remain accessible. No personal data is collected by the guide.
+
+V20.2: full-text search in the four licensed Bible editions, defaulting to the reader’s language (both Portuguese editions in Portuguese). Returns exact matches, keywords, suggested verses and related terms separately labeled, plus relevant studies. The first search fetches the selected edition books in batches from the same licensed source files; partial fetch failures are explicitly reported. Search terms never leave the browser as query parameters or go to an external search provider; a volatile draft enables back navigation and is lost when the page reloads or is cleared.
