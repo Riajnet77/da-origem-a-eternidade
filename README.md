@@ -1,5 +1,5 @@
 # Da Origem à Eternidade / From Origin to Eternity / Del Origen a la Eternidad
-Static web app, V20.3 (editorial audit: safety, source context, guided summaries). No backend or paid API. Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL), with 66 books and 1,189 chapters per edition. Study sections, menus and Bible reading are localized; longer Portuguese care and belief articles have shorter localized versions. Independent scholarly and theological review remains pending.
+Static web app, V21 (theological and academic editorial consolidation). No backend or paid API. Protestant Bible in Portuguese (ONBV and BLIVRE), English (WEB), Spanish (VBL), with 66 books and 1,189 chapters per edition. Study sections, menus and Bible reading are localized; longer Portuguese care and belief articles have shorter localized versions. Independent scholarly and theological review remains pending.
 
 ## Local preview
 `python -m http.server 8000 --directory dist`; open http://localhost:8000.
@@ -31,3 +31,15 @@ V20.2: full-text search in the four licensed Bible editions, defaulting to the r
 The external Claude report reviewed the earlier b05ecfa snapshot, not V20.2. This release corrects the confirmed contact URI and risk-expression search routing (PT/EN/ES), differentiates crisis from abuse, restores localized health/protection cautions, limits lesson archaeology to relevant context, brings guided narrative summaries into view, clarifies the cross in Portuguese, identifies all four Bible editions, and discloses the pending human editorial review. The Brazilian contact resources are explicitly labeled; other readers are directed to their local emergency services. No search phrase detector is exhaustive or a clinical assessment.
 
 Existing later modules already examine resurrection hypotheses, historical evidence and judgment, and label empty source verses. These do not replace scholarly review. Remaining work includes deeper parity across localized care and worldview studies, incarnation, Trinity, ascension/return, historical-critical debates, denominational differences, independent review of original-language and Jewish sources, and international specialist review. AI review is not certification. Run `node tests/audit-safety.cjs` in addition to the existing static, full-text-search and PWA tests.
+
+## V21 — consolidation of the editorial audit (22 December 2026)
+
+- Seven new trilingual essential-christian studies: incarnation, Trinity, cross and atonement, ascension/return/judgment, those who have not heard the gospel, church/baptism/communion, and David/exile/servant; integrated with the existing resurrection dossier in an eight-step reading sequence.
+- Four historical-critical dossiers: Genesis/Adam/evolution, Torah/Exodus, Daniel/Isaiah, and Gospel authorship. Each distinguishes evidence, disputed interpretations and faith.
+- Five new faith comparisons: Catholicism, Jehovah's Witnesses, Latter-day Saints, Umbanda and Candomblé. Catholicism is represented as a Christian tradition. Expanded arguments for Spiritism, Islam, rabbinic Judaism, Hinduism and Buddhism.
+- All 21 care topics now have developed English/Spanish treatments of objections, biblical response and practical next steps. These are localized adaptations, not literal complete translations.
+- All 32 guided studies have links to topic-specific investigation and sources; these are not independently peer-reviewed exegesis for each verse. Primary religious texts and academic resources are differentiated; historical criticism is not treated as proof of or against theological inspiration. Both previously questioned PDF pages do discuss the relevant topic (Met catalogue p.108 and British Museum p.27); original links remain optional.
+- Declared editorial position: Protestant canon, Nicene Christology and Trinity, Christ as sole mediator, grace as foundation. Denominational disputes are identified without claiming the owner has chosen a particular atonement, sacramental or sexual-ethics doctrine. No human academic/clinical/theological certification is claimed.
+- Independent review remains a necessary future human activity, including complete PT/EN/ES editorial equivalence, specialist review of Jewish/original-language sources, health guidance, and input from representatives of diverse Afro-Brazilian traditions. No public endorsement by any consulted source is implied.
+
+Validation commands: `node tests/audit-static.cjs`, `node tests/audit-safety.cjs`, `node tests/bible-search.cjs`, `node tests/release.cjs`.
