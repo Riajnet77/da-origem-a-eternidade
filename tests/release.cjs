@@ -13,7 +13,7 @@ const cache={open:async n=>cacheStore(n),keys:async()=>[...storage.keys()],delet
 const ctx={URL,Response,location:new URL(root),caches:cache,fetch:async r=>{if(!network.online)throw Error('offline');return new Response('network '+key(r))},self:{addEventListener:(s,f)=>handlers[s]=f,skipWaiting:async()=>{},clients:{claim:async()=>{}}}};
 vm.runInNewContext(fs.readFileSync('dist/sw.js','utf8'),ctx);
 let job;const e={waitUntil:p=>job=p};await cache.open('origem-shell-v19');handlers.install(e);await job;handlers.activate(e);await job;
-assert(!storage.has('origem-shell-v19'));assert(storage.has('origem-shell-v20.2.1'));
+assert(!storage.has('origem-shell-v19'));assert(storage.has('origem-shell-v20.3'));
 const get=async(path,mode='cors')=>{let response;handlers.fetch({request:{url:key(path),method:'GET',mode},respondWith:p=>response=p});return response};
 const file='bible-data/onbv-GEN.json';assert((await get(file)).ok);
 network.online=false;
