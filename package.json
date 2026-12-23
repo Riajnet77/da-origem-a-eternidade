@@ -1,0 +1,8 @@
+{
+  "name": "da-origem-a-eternidade",
+  "version": "21.2.0",
+  "private": true,
+  "dependencies": {
+    "qrcode": "1.5.4"
+  }
+}
