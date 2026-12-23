@@ -1,6 +1,6 @@
 {
   "outputDirectory": "dist",
-  "buildCommand": "",
+  "buildCommand": "node -e \"console.log('Static application ready')\"",
   "installCommand": "npm install --no-audit --no-fund",
   "framework": null
 }
